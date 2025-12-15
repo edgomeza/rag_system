@@ -1,0 +1,2 @@
+Para la base de datos bitemporal de Oracle, implementa un modulo llamado examen que reciba un dato DNI y muestre el informe cronologico de esa persona, dni, nombre, sueldo, numdep, tiv, tfv
+Siguiendo el estilo (de la fecha x a la fecha y, estuvo cobreando x en el departamento x)
