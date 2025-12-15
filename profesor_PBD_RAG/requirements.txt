@@ -1,0 +1,23 @@
+# Sistema RAG - Profesor Experto en Programación de Bases de Datos
+# Requirements file
+
+# Core Frameworks and Data Science
+
+streamlit
+
+# AI/LLM/Vector Tools
+
+google-ai-generativelanguage
+openai
+langchain
+langchain-core
+langchain-community
+langchain-chroma
+chromadb
+pypdf
+
+# Utilities and APIs
+
+pydantic
+httpx
+beautifulsoup4
